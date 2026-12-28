@@ -4,7 +4,7 @@
 
 ## Play Online
 
-**[Play Geometry Dash Meltdown](https://geometry-dash-meltdown-webport.pages.dev)**
+**[Play Geometry Dash Meltdown](https://gd-meltdown-webport.pages.dev)**
 
 The hosted version is deployed from this repository using Cloudflare Pages.
 
